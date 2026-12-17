@@ -649,6 +649,15 @@ conversation-view-settings-link = Configure Conversation View in Beta Features
 conversation-view-callout-description = Group related messages into a conversation.
 conversation-view-beta-badge = Beta
 conversation-view-try-beta-link = Try it in Beta Features
+dark-mode-message-body-legend = Dark mode for message body
+dark-mode-show-messages-checkbox =
+    .label = Show messages in dark mode
+    .accesskey = d
+dark-mode-show-messages-description = Displays every message on a dark background, even when the sender used light colors.
+dark-mode-toggle-button-checkbox =
+    .label = Add a light and dark toggle button to messages
+    .accesskey = m
+dark-mode-toggle-button-description = Adds a button to the message header that switches one message between light and dark. The setting above stays the same.
 conversation-view-checkbox-label =
     .label = Enable conversation view
     .accesskey = c
@@ -1240,6 +1249,9 @@ no-preview-description = This theme is not valid or is currently unavailable (di
 chat-variant-label =
     .value = Variant:
     .accesskey = V
+# Please keep the placeholder string short to avoid truncation.
+search-settings-input =
+    .placeholder = Search settings…
 # This is used to determine the width of the search field in about:preferences,
 # in order to make the entire placeholder string visible
 #
@@ -1412,6 +1424,10 @@ accent-color-ink =
 accent-color-teal =
     .label = Teal
 accent-color-disabled-description = Accent colors are not supported in High Contrast mode.
+appearance-themes-from-addons-legend = Themes from add-ons
+appearance-find-and-manage-themes-button =
+    .label = Find and manage themes
+    .accesskey = F
 default-message-list-legend = Message List
 appearance-view-style-select =
     .value = Select view style:
